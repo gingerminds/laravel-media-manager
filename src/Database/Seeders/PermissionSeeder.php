@@ -20,6 +20,6 @@ class PermissionSeeder extends Seeder
         Permission::updateOrCreate(['name' => 'edit media_categories', 'guard_name' => 'web']);
         Permission::updateOrCreate(['name' => 'delete media_categories', 'guard_name' => 'web']);
 
-        $this->command->info('Permissions table seeded!');
+        $this->command?->info('Permissions table seeded!');
     }
 }
