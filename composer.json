@@ -15,7 +15,7 @@
     ],
     "require": {
         "php": "^8.4",
-        "gingerminds/laravel-core": "^4.9",
+        "gingerminds/laravel-core": "^5.0",
         "league/glide": "^4.0",
       "ext-zip": "*"
     },
