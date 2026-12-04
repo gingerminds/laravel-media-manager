@@ -12,7 +12,8 @@ return static function (RectorConfig $rectorConfig): void {
     $rectorConfig->sets([
         SetList::CODE_QUALITY,
         SetList::DEAD_CODE,
-        SetList::PHP_84,
+        // SetList::PHP_84 was removed in rector 2.9; same rules, by path.
+        __DIR__ . '/vendor/rector/rector/config/set/php84.php',
     ]);
 
     // Ajouter des règles rector
